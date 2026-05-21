@@ -1,0 +1,20 @@
+2026-05-21 18:55:38 | INFO | Logger working!
+2026-05-21 19:02:36 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:09 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:09 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:09 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:09 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-05-21 19:05:09 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-05-21 19:05:09 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-05-21 19:05:11 | INFO | MARKET order placed successfully | OrderID: 13172412848 | Status: NEW
+2026-05-21 19:05:11 | INFO | MARKET order placed successfully | OrderID: 13172412848 | Status: NEW
+2026-05-21 19:05:11 | INFO | MARKET order placed successfully | OrderID: 13172412848 | Status: NEW
+2026-05-21 19:05:31 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:31 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:31 | INFO | Successfully connected to Binance Futures Testnet.
+2026-05-21 19:05:31 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: SELL | Quantity: 0.01
+2026-05-21 19:05:31 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: SELL | Quantity: 0.01
+2026-05-21 19:05:31 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: SELL | Quantity: 0.01
+2026-05-21 19:05:32 | INFO | MARKET order placed successfully | OrderID: 13172414105 | Status: NEW
+2026-05-21 19:05:32 | INFO | MARKET order placed successfully | OrderID: 13172414105 | Status: NEW
+2026-05-21 19:05:32 | INFO | MARKET order placed successfully | OrderID: 13172414105 | Status: NEW
