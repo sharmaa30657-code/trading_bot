@@ -23,6 +23,7 @@ trading_bot/
 ### 1. Clone the Repository
 ### 2. Install Dependencies
 ### 3. Configure API Keys
+
 Create a `.env` file in the root folder:
 Get your API keys from: https://testnet.binancefuture.com
 
@@ -32,6 +33,7 @@ Get your API keys from: https://testnet.binancefuture.com
 
 ### Place a MARKET BUY order
 ### Place a MARKET SELL order
+### Place a LIMIT BUY order
 ### Place a LIMIT BUY order
 ---
 
